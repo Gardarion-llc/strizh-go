@@ -1,0 +1,10 @@
+{
+  "generator": "strizh-site short links",
+  "host": "go.strizh.ru",
+  "files": [
+    "404.html",
+    "s/link.js",
+    "s/links.json",
+    "s/og-image.png"
+  ]
+}
